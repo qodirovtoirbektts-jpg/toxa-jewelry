@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison Toxa — Haute Joaillerie & Bespoke Diamond Wedding Rings</title>
+  <meta name="description" content="Maison Toxa crafts exceptional GIA-certified diamond wedding rings, solitaire engagement bands, and bespoke high jewelry cast in 950 platinum and 18K recycled gold.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Haute Joaillerie Ribbon -->
+  <aside class="top-banner">
+    <div class="container banner-inner">
+      <span>PARIS • PLACE VENDÔME</span>
+      <span class="gold-dot">♦</span>
+      <span>Complimentary Worldwide Insured Delivery & Lifetime Care Guarantee</span>
+      <span class="gold-dot">♦</span>
+      <span>NEW YORK • FIFTH AVENUE</span>
+    </div>
+  </aside>
+
+  <!-- Header -->
+  <header class="atelier-header" id="header">
+    <div class="container header-container">
+      <div class="header-left">
+        <button class="nav-trigger" id="sizeGuideBtn">📏 Ring Size Guide</button>
+      </div>
+
+      <a href="#" class="brand-atelier">
+        <span class="brand-crest">✦</span>
+        <span class="brand-name">MAISON <strong>TOXA</strong></span>
+        <small class="brand-sub">HAUTE JOAILLERIE • PARIS</small>
+      </a>
+
+      <div class="header-right">
+        <nav class="nav-menu" id="navMenu">
+          <a href="#collections" class="nav-item">Bridal Collections</a>
+          <a href="#atelier" class="nav-item">Custom Atelier</a>
+          <a href="#diamonds" class="nav-item">The 4Cs</a>
+          <a href="#concierge" class="nav-item">VIP Concierge</a>
+        </nav>
+        <a href="#atelier" class="btn btn-gold btn-sm">Bespoke Ring</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-halo"></div>
+      <div class="container hero-layout">
+        <div class="hero-editorial">
+          <span class="hero-kicker">THE 2026 BRIDAL SOLITAIRE MONOGRAPH</span>
+          <h1 class="hero-title">
+            Eternal Symbols of <br>
+            <span class="gold-gradient">Boundless Devotion.</span>
+          </h1>
+          <p class="hero-desc">
+            Handcrafted with ethically sourced, GIA-certified colorless diamonds and forged by master goldsmiths in Paris. Every ring is a bespoke masterpiece designed to be cherished for generations.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#atelier" class="btn btn-gold btn-lg">Design Your Ring</a>
+            <a href="#collections" class="btn btn-ghost btn-lg">Explore Collections</a>
+          </div>
+
+          <div class="hero-assurance-bar">
+            <div class="assurance-item">
+              <span class="item-icon">💎</span>
+              <div>
+                <strong>GIA / IGI Triple EX</strong>
+                <small>Conflict-free Kimberly Process</small>
+              </div>
+            </div>
+            <div class="assurance-item">
+              <span class="item-icon">⚜️</span>
+              <div>
+                <strong>950 Platinum & 18K</strong>
+                <small>Recycled ecological metals</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-render-column">
+          <div class="ring-display-card">
+            <div class="ring-glimmer"></div>
+            <div class="diamond-ring-art">
+              <div class="ring-band"></div>
+              <div class="ring-setting">
+                <div class="diamond-crown">
+                  <div class="facet facet-top"></div>
+                  <div class="facet facet-shine"></div>
+                </div>
+              </div>
+            </div>
+            <div class="ring-meta-tag">
+              <span class="tag-model">THE ROYAL SOLITAIRE</span>
+              <span class="tag-specs">2.50 Carat • D Flawless • Platinum 950</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Ring Customizer -->
+    <section class="atelier-section" id="atelier">
+      <div class="container">
+        <div class="section-title-wrap text-center">
+          <span class="section-kicker">BESPOKE INTERACTIVE ATELIER</span>
+          <h2>Build Your Dream Engagement Ring</h2>
+          <p>Customize stone size, diamond cut geometry, and noble precious metal with real-time aesthetic and price feedback.</p>
+        </div>
+
+        <div class="atelier-workbench">
+          <div class="workbench-controls">
+            <!-- Cut Selection -->
+            <div class="control-group">
+              <label class="control-label">1. Select Diamond Cut Shape</label>
+              <div class="cut-grid" id="cutGrid">
+                <button class="cut-btn active" data-cut="round" data-price="0">
+                  <span class="cut-symbol">○</span>
+                  <strong>Round Brilliant</strong>
+                </button>
+                <button class="cut-btn" data-cut="oval" data-price="400">
+                  <span class="cut-symbol">⬭</span>
+                  <strong>Oval Elegance</strong>
+                </button>
+                <button class="cut-btn" data-cut="emerald" data-price="800">
+                  <span class="cut-symbol">▭</span>
+                  <strong>Emerald Step</strong>
+                </button>
+                <button class="cut-btn" data-cut="cushion" data-price="600">
+                  <span class="cut-symbol">▢</span>
+                  <strong>Royal Cushion</strong>
+                </button>
+              </div>
+            </div>
+
+            <!-- Carat Weight Slider -->
+            <div class="control-group">
+              <div class="label-row">
+                <label class="control-label">2. Carat Weight</label>
+                <strong class="carat-val" id="caratDisplay">2.00 Carats</strong>
+              </div>
+              <input type="range" min="0.8" max="4.0" step="0.1" value="2.0" id="caratSlider" class="gold-range">
+              <div class="range-scale">
+                <span>0.8 ct</span><span>2.0 ct</span><span>4.0 ct</span>
+              </div>
+            </div>
+
+            <!-- Precious Metal -->
+            <div class="control-group">
+              <label class="control-label">3. Precious Band Metal</label>
+              <div class="metal-row" id="metalGroup">
+                <button class="metal-btn active" data-metal="platinum" data-metal-price="1200" data-name="950 Pure Platinum">
+                  <span class="metal-swatch swatch-plat"></span>
+                  <strong>950 Platinum (+$1,200)</strong>
+                </button>
+                <button class="metal-btn" data-metal="yellow" data-metal-price="800" data-name="18K Royal Yellow Gold">
+                  <span class="metal-swatch swatch-yellow"></span>
+                  <strong>18K Yellow Gold (+$800)</strong>
+                </button>
+                <button class="metal-btn" data-metal="rose" data-metal-price="800" data-name="18K Warm Rose Gold">
+                  <span class="metal-swatch swatch-rose"></span>
+                  <strong>18K Rose Gold (+$800)</strong>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Valuation Summary -->
+          <div class="workbench-summary">
+            <div class="summary-card">
+              <span class="card-crest">MAISON TOXA ESTIMATE</span>
+              <div class="estimated-price" id="customPriceDisplay">$12,800</div>
+              <span class="delivery-indicator">📦 Bespoke Master Goldsmith Handcrafted: 3 Weeks</span>
+
+              <div class="spec-list">
+                <div class="spec-row">
+                  <span>Selected Cut:</span>
+                  <strong id="summaryCut">Round Brilliant</strong>
+                </div>
+                <div class="spec-row">
+                  <span>Carat Weight:</span>
+                  <strong id="summaryCarat">2.00 Carats</strong>
+                </div>
+                <div class="spec-row">
+                  <span>Color & Clarity:</span>
+                  <strong>F Color / VVS1 Clarity</strong>
+                </div>
+                <div class="spec-row">
+                  <span>Precious Metal:</span>
+                  <strong id="summaryMetal">950 Pure Platinum</strong>
+                </div>
+                <div class="spec-row">
+                  <span>Certification:</span>
+                  <strong>GIA Dossier Included</strong>
+                </div>
+              </div>
+
+              <button class="btn btn-gold btn-block" id="reserveRingBtn">Reserve This Creation</button>
+              <button class="btn btn-ghost btn-block" id="bookConsultBtn">Book Virtual Gemologist Session</button>
+              <small class="cert-caption">🔒 Insured courier delivery & free resizing for 100 days</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Bridal Collections -->
+    <section class="collections-section" id="collections">
+      <div class="container">
+        <div class="section-title-wrap text-center">
+          <span class="section-kicker">HAUTE JOAILLERIE REPERTOIRE</span>
+          <h2>Signature Bridal Masterpieces</h2>
+        </div>
+
+        <div class="collections-grid">
+          <!-- Item 1 -->
+          <div class="ring-card">
+            <div class="card-art-box">
+              <span class="ring-emoji">💍</span>
+              <span class="card-badge">CLASSIC CROWN</span>
+            </div>
+            <div class="card-details">
+              <h3>The Vendôme Solitaire</h3>
+              <p>Four-prong knife-edge platinum shank with an elevated cathedral basket to maximize light refraction.</p>
+              <div class="card-foot">
+                <span class="price-from">From $6,400</span>
+                <button class="btn btn-outline-gold btn-sm view-ring-btn" data-ring="The Vendôme Solitaire">Details</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="ring-card">
+            <div class="card-art-box">
+              <span class="ring-emoji">✨💍✨</span>
+              <span class="card-badge">ROYAL PAVÉ</span>
+            </div>
+            <div class="card-details">
+              <h3>The Eternal Halo Grace</h3>
+              <p>Brilliant center solitaire embraced by 28 micro-pavé diamonds and concealed gallery surprise stones.</p>
+              <div class="card-foot">
+                <span class="price-from">From $8,900</span>
+                <button class="btn btn-outline-gold btn-sm view-ring-btn" data-ring="The Eternal Halo Grace">Details</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="ring-card">
+            <div class="card-art-box">
+              <span class="ring-emoji">👑💍</span>
+              <span class="card-badge">VINTAGE REGAL</span>
+            </div>
+            <div class="card-details">
+              <h3>The Marquise Heritage</h3>
+              <p>Art Deco tapered baguette side-stones set in 18K yellow gold, recalling Parisian Belle Époque romance.</p>
+              <div class="card-foot">
+                <span class="price-from">From $11,500</span>
+                <button class="btn btn-outline-gold btn-sm view-ring-btn" data-ring="The Marquise Heritage">Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Diamond 4Cs Masterclass -->
+    <section class="diamonds-section" id="diamonds">
+      <div class="container">
+        <div class="four-cs-box">
+          <div class="cs-text">
+            <span class="section-kicker">THE TOXA DIAMOND STANDARD</span>
+            <h2>The Art of the 4Cs</h2>
+            <p>We reject 99.3% of mined diamonds. Only stones exhibiting exceptional fire, zero visual inclusions, and triple-excellent symmetry make it into Maison Toxa settings.</p>
+
+            <div class="cs-accordion">
+              <div class="cs-item">
+                <h4>01. Cut: The Engine of Sparkle</h4>
+                <p>Mathematical proportions engineered to reflect 100% of entering light back through the table facets.</p>
+              </div>
+              <div class="cs-item">
+                <h4>02. Color: The Absence of Tint</h4>
+                <p>We strictly curate stones within the rare D, E, and F colorless spectrum.</p>
+              </div>
+              <div class="cs-item">
+                <h4>03. Clarity: Purity from the Depths of Earth</h4>
+                <p>Flawless (FL) to Very Very Slightly Included (VVS), completely eye-clean under 10x gemological magnification.</p>
+              </div>
+              <div class="cs-item">
+                <h4>04. Carat: Precision Weight Calibration</h4>
+                <p>Balanced millimeter spread to ensure optimal visual face-up size without unnecessary bottom weight.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cs-visual">
+            <div class="gia-badge-card">
+              <span class="gia-logo">GIA</span>
+              <h4>Gemological Institute of America</h4>
+              <p>Every Maison Toxa ring is accompanied by an immutable GIA lab certificate and laser-inscribed girdle identification number.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIP Concierge Appointment -->
+    <section class="concierge-section" id="concierge">
+      <div class="container">
+        <div class="concierge-box">
+          <span class="section-kicker">PRIVATE SALON INVITATION</span>
+          <h2>Book a Private Consultation</h2>
+          <p>Meet with our private gemologist in Paris, New York, or via high-definition digital lounge to view loose stones and curate your bespoke ring.</p>
+
+          <form class="concierge-form" id="conciergeForm">
+            <div class="form-row">
+              <input type="text" placeholder="Title & Full Name" required id="vipName">
+              <input type="email" placeholder="Email Address" required id="vipEmail">
+            </div>
+            <div class="form-row">
+              <select id="vipSalon">
+                <option value="paris">Paris Boutique — 18 Place Vendôme</option>
+                <option value="newyork">New York Salon — 745 Fifth Avenue</option>
+                <option value="virtual">Private Virtual Video Consultation</option>
+              </select>
+              <input type="date" required id="vipDate">
+            </div>
+            <textarea placeholder="Tell us about your proposal date, ring style preferences, and target budget..." rows="3" id="vipNotes"></textarea>
+            <button type="submit" class="btn btn-gold btn-lg btn-block">Confirm Concierge Request</button>
+          </form>
+          <div class="concierge-feedback" id="conciergeFeedback"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Size Guide Modal -->
+  <div class="modal-backdrop" id="sizeGuideModal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3>International Ring Size Reference</h3>
+        <button class="modal-close" id="closeSizeGuideBtn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>Wrap a flexible strip of paper around the base of your intended finger. Mark where the paper overlaps, measure with a millimeter ruler:</p>
+        <div class="size-table-wrap">
+          <table class="size-table">
+            <thead>
+              <tr><th>US Size</th><th>Inner Circumference</th><th>EU / French</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>5</td><td>49.3 mm</td><td>49</td></tr>
+              <tr><td>6</td><td>51.9 mm</td><td>52</td></tr>
+              <tr><td>7</td><td>54.4 mm</td><td>54</td></tr>
+              <tr><td>8</td><td>57.0 mm</td><td>57</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="atelier-footer">
+    <div class="container footer-grid">
+      <div class="footer-col brand-col">
+        <div class="brand-atelier">
+          <span class="brand-crest">✦</span>
+          <span class="brand-name">MAISON <strong>TOXA</strong></span>
+        </div>
+        <p>Haute joaillerie and bespoke diamond bridal creations celebrating eternal affection and timeless craftsmanship.</p>
+        <p class="copyright">&copy; 2026 Maison Toxa Joaillerie. Curated with devotion for <strong>Toxa</strong>.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>SALONS</h4>
+        <span>Paris: 18 Place Vendôme</span>
+        <span>New York: 745 Fifth Avenue</span>
+        <span>Geneva: Rue du Rhône 22</span>
+      </div>
+
+      <div class="footer-col">
+        <h4>ATELIER</h4>
+        <a href="#atelier">Custom Engagement Rings</a>
+        <a href="#collections">Wedding Bands</a>
+        <a href="#diamonds">Certified Diamonds</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>ASSURANCE</h4>
+        <span>Lifetime Diamond Upgrade</span>
+        <span>Complimentary Annual Polishing</span>
+        <span>GIA Verified Dossier</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

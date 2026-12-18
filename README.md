@@ -1,53 +1,28 @@
-# Maison Toxa — Oliy Zargarlik & Olmos Nikoh Uzuklari Ateleysi
+# ZARHAL (Toxa)
 
-Maison Toxa — Parijning Vandom maydoni (Place Vendôme) zargarlik an'analari asosida yaratilgan, GIA sertifikatli tabiiy olmoslar va 950 sof platina hamda 18K tilla nikoh uzuklari ateleysining hashamatli veb-interfeysi (UI).
+Toʻy va unashtiruv uzuklarini buyurtma asosida yasaydigan zargarlik ustaxonasi sayti.
 
----
+ZARHAL — oʻylab topilgan ustaxona, sayt portfolio uchun UI namunasi. Usta, sharhlar, manzil va oltin narxi namuna sifatida yozilgan.
 
-## 📸 Veb-Sahifa Ko'rinishi (Skrinshot)
+Sayt: https://qodirovtoirbektts-jpg.github.io/toxa-jewelry/
 
-![Maison Toxa Veb-Sahifa Skrinshoti](./preview.png)
+![Sayt koʻrinishi](./preview.png)
 
----
+## Saytda nimalar bor
 
-## 🌟 Asosiy Imkoniyatlar va Funksiyalar
+- Beshta tayyor model, narxlari konstruktordagi formula boʻyicha hisoblanadi.
+- Uzuk konstruktori: metall, kenglik, tosh, oʻlcham va ichki yozuv. Uzuk rasmi rangi va qalinligi oʻzgaradi, narx va taxminiy ogʻirlik darhol chiqadi.
+- Oʻlcham topish: ip uzunligini kiritsangiz, uzuk oʻlchami chiqadi va konstruktorga oʻtadi.
+- Ustaxonaga yozilish oynasi: dushanbadan tashqari keyingi olti kun, ism va telefon tekshiriladi.
 
-1. **Haute Joaillerie Hashamati & Dizayn Tizimi**:
-   - Qirollik qora obsidian foni (`#0b0d11`), shampan oltini (`#d4af37`) va nurlanuvchi olmos yog'dulari.
-   - `Cinzel` va `Montserrat` qirollik shriftlari uyg'unligi.
+## Ishga tushirish
 
-2. **Interaktiv Nikoh Uzugi Ustaxonasi (Bespoke Ring Customizer)**:
-   - Olmos shaklini tanlash (Dumaloq Brilliant, Oval, Zumrad step, Qirollik yostiqchasi).
-   - Karat og'irligi slayderi (0.8 karatan 4.0 karatgacha).
-   - Qimmatbaho metall (950 sof Platina, 18K sariq tilla, 18K pushti tilla).
-   - Real vaqt rejimida eksklyuziv narx hisoblab beruvchi zargarlik kalkulyatori.
+`index.html` faylini brauzerda oching.
 
-3. **Xalqaro Uzuk O'lchamini Aniqlash Modali (Size Guide)**:
-   - AQSH, Yevropa va Fransiya o'lchov standartlaridagi barmoq aylanasi millimetr jadvali.
+## Texnologiyalar
 
-4. **Olmoslarning 4C Qoidasi (Cut, Color, Clarity, Carat)**:
-   - GIA va IGI laboratoriyalari tasdiqlagan eng beg'ubor toifadagi toshlar seleksiyasi.
+HTML, CSS, SVG, oddiy JavaScript. Shriftlar — Cormorant Garamond va Inter, ikonkalar — Font Awesome.
 
-5. **Shaxsiy VIP Gemolog Qabuliga Yozilish (Concierge Booking)**:
-   - Parij, Nyu-York salonlarida yoki shifrlangan video aloqa orqali yakkama-yakka uchrashuv belgilash shakli.
+## Fotosuratlar
 
----
-
-## 🛠 Texnologiyalar Steki
-
-- **HTML5**: Elita zargarlik brendlari andozasidagi tuzilma.
-- **CSS3 (Vanilla)**: Oltin nurlar, yaltirovchi animatsiyalar, nozik ramkalar.
-- **JavaScript (ES6+)**: Karat va metallar kombinatsiyasi narx formulasi, o'lchamlar modali, bron shakli.
-- **Shriftlar**: Google Fonts (Cinzel, Montserrat).
-
----
-
-## 🔗 Havolalar
-
-- **GitHub Repositoriyasi**: [https://github.com/qodirovtoirbektts-jpg/toxa-jewelry](https://github.com/qodirovtoirbektts-jpg/toxa-jewelry)
-- **Jonli Veb-Sahifa (Live Demo)**: [https://qodirovtoirbektts-jpg.github.io/toxa-jewelry/](https://qodirovtoirbektts-jpg.github.io/toxa-jewelry/)
-
----
-
-### 👨‍💻 Muallif
-**Toxa (qodirovtoirbektts-jpg)**
+Wikimedia Commons: uzuklar.jpg — Jeff Belmonte (CC BY 2.0), yogoch.jpg — Rgaudin (CC0), olchagich.jpg va gul.jpg — Mauro Cateb (CC BY-SA 3.0), ustaxona.jpg — Thomas Farley (CC0), safir.jpg — YippeeD (CC BY-SA 4.0), olmos.jpg — CatherineLewis1976 (CC BY-SA 4.0).
